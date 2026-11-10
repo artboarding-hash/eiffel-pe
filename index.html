@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0d10">
-  <meta name="description" content="Eiffel is a copilot for licensed structural engineers producing cold-formed steel calculation packages.">
-  <meta name="eiffel-build" content="eiffel-pe-card-v1-20260904">
+  <meta name="description" content="A structural engineering copilot for cold-formed steel: from architectural drawings to a calculation package a licensed engineer can check and stamp.">
+  <meta name="eiffel-build" content="eiffel-pe-card-v2-20261109">
   <title>Eiffel — Structural engineering copilot</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
@@ -122,6 +122,25 @@
       padding-top: 0.12rem;
     }
 
+    .example {
+      max-width: 42rem;
+      margin: clamp(1.6rem, 4vw, 2.4rem) 0 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.5;
+    }
+    .example-label {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 760;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .example a { color: var(--accent-soft); font-weight: 650; text-decoration: none; text-underline-offset: 0.25rem; }
+    .example a:hover { text-decoration: underline; }
+
     .contact {
       display: inline-flex;
       align-items: center;
@@ -178,7 +197,7 @@
   </style>
 </head>
 <body>
-  <!-- eiffel-pe-card-v1-20260904 -->
+  <!-- eiffel-pe-card-v2-20261109 -->
   <main>
     <section class="card" aria-labelledby="headline">
       <header class="brand">
@@ -187,13 +206,16 @@
       </header>
 
       <h1 id="headline">Engineering work, made traceable.</h1>
-      <p class="intro">A copilot for licensed structural engineers producing cold-formed steel calculation packages.</p>
+      <p class="intro">A structural engineering copilot for cold-formed steel. It takes the architectural drawings, runs the structural calculations, and produces a calculation package that a licensed engineer can check and stamp.</p>
 
       <ul class="principles">
-        <li><span>01</span>The agent gathers inputs, runs deterministic calculations, and checks its work.</li>
+        <li><span>01</span>The agent gathers inputs from the drawings, runs deterministic calculations, and checks its work.</li>
         <li><span>02</span>Every design number comes from reproducible engineering software.</li>
-        <li><span>03</span>A licensed structural engineer reviews, applies judgment, and stamps outside Eiffel.</li>
+        <li><span>03</span>The same drawings are carried into a BIM model, so structural, architectural and MEP coordination happens before construction starts.</li>
+        <li><span>04</span>A licensed structural engineer reviews, applies judgment, and stamps outside Eiffel.</li>
       </ul>
+
+      <p class="example"><span class="example-label">Live example</span> 1756 N Serrano, Hollywood &mdash; 6-story cold-formed-steel building, modeled from the architect&rsquo;s drawings. <a href="/serrano/">eiffel.pe/serrano</a></p>
 
       <a class="contact" href="mailto:hello@eiffel.pe" aria-label="Email Eiffel at hello@eiffel.pe">hello@eiffel.pe</a>
     </section>
