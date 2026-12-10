@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0d10">
   <meta name="description" content="A structural engineering copilot for cold-formed steel: from architectural drawings to a calculation package a licensed engineer can check and stamp.">
-  <meta name="eiffel-build" content="eiffel-pe-card-v2-20261109">
+  <meta name="eiffel-build" content="eiffel-pe-card-v3-20261210">
   <title>Eiffel — Structural engineering copilot</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
@@ -141,6 +141,32 @@
     .example a { color: var(--accent-soft); font-weight: 650; text-decoration: none; text-underline-offset: 0.25rem; }
     .example a:hover { text-decoration: underline; }
 
+    .areas {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      max-width: 42rem;
+      margin: clamp(1.8rem, 5vw, 2.8rem) 0 0;
+    }
+    .areas a {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      min-height: 3rem;
+      padding: 0.95rem 1rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: 0.9rem;
+      background: rgba(255, 255, 255, 0.025);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 160ms ease, background 160ms ease;
+    }
+    .areas a:hover { border-color: var(--accent); background: rgba(240, 180, 41, 0.06); }
+    .areas a:focus-visible { outline: 2px solid var(--accent); outline-offset: 0.2rem; }
+    .areas strong { display: flex; justify-content: space-between; align-items: baseline; font-size: 1.05rem; font-weight: 720; letter-spacing: -0.01em; }
+    .areas strong::after { content: "\2192"; color: var(--accent); font-weight: 600; }
+    .areas small { color: var(--muted); font-size: 0.86rem; line-height: 1.4; }
+
     .contact {
       display: inline-flex;
       align-items: center;
@@ -186,6 +212,12 @@
 
       .brand { margin-bottom: clamp(2.8rem, 12vh, 5.5rem); }
       .intro { font-size: 1.05rem; }
+      .areas { grid-template-columns: 1fr; gap: 0.6rem; margin-top: 1.6rem; }
+      .areas a { flex-direction: row; align-items: baseline; gap: 0.75rem; padding: 0.85rem 0.95rem; }
+      .areas strong { flex: 0 0 5.6rem; order: 0; }
+      .areas strong::after { content: none; }
+      .areas small { flex: 1; }
+      .areas a::after { content: "\2192"; color: var(--accent); }
       .principles { margin-top: 2rem; }
       .principles li { padding: 0.78rem 0; font-size: 0.94rem; }
       .contact { margin-top: 2rem; }
@@ -197,7 +229,7 @@
   </style>
 </head>
 <body>
-  <!-- eiffel-pe-card-v2-20261109 -->
+  <!-- eiffel-pe-card-v3-20261210 -->
   <main>
     <section class="card" aria-labelledby="headline">
       <header class="brand">
@@ -207,6 +239,12 @@
 
       <h1 id="headline">Engineering work, made traceable.</h1>
       <p class="intro">A structural engineering copilot for cold-formed steel. It takes the architectural drawings, runs the structural calculations, and produces a calculation package that a licensed engineer can check and stamp.</p>
+
+      <nav class="areas" aria-label="Eiffel work areas">
+        <a href="mailto:hello@eiffel.pe?subject=Structural%20calculation%20package" aria-label="Structural: email Eiffel about a calculation package"><strong>Structural</strong><small>Cold-formed steel calculation packages</small></a>
+        <a href="/geotech/"><strong>Geotech</strong><small>Soils and geology records by lot</small></a>
+        <a href="/serrano/"><strong>BIM</strong><small>1756 N Serrano, 6-story model</small></a>
+      </nav>
 
       <ul class="principles">
         <li><span>01</span>The agent gathers inputs from the drawings, runs deterministic calculations, and checks its work.</li>
